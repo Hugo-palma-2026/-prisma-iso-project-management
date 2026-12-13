@@ -1,0 +1,225 @@
+{
+  "identification": {
+    "by_database": {
+      "Scopus": {
+        "identified": 81,
+        "ineligible_document_type": 12,
+        "missing_lens_type_outside_period": 0,
+        "ineligible_language": 5,
+        "outside_2020_2026": 31,
+        "eligible_before_deduplication": 33,
+        "duplicates": 0,
+        "manual_screening": 33
+      },
+      "Lens": {
+        "identified": 254,
+        "ineligible_document_type": 68,
+        "missing_lens_type_outside_period": 56,
+        "ineligible_language": 0,
+        "outside_2020_2026": 42,
+        "eligible_before_deduplication": 88,
+        "duplicates": 25,
+        "manual_screening": 63
+      }
+    },
+    "total": {
+      "identified": 335,
+      "ineligible_document_type": 80,
+      "ineligible_language": 5,
+      "outside_2020_2026": 73,
+      "missing_lens_type_outside_period": 56,
+      "eligible_before_deduplication": 121,
+      "duplicates": 25,
+      "manual_screening": 96
+    }
+  },
+  "screening": {
+    "records_screened": 96,
+    "excluded": 70,
+    "exclusion_reasons": {
+      "Standard mentioned only in passing": 41,
+      "Out of scope": 16,
+      "Ineligible document type": 9,
+      "Abstract or full text unavailable": 3,
+      "Reason not recorded": 1
+    },
+    "reports_sought": 26,
+    "reports_not_retrieved_recorded": 0,
+    "reports_assessed_and_coded": 20,
+    "reports_excluded_after_full_text_recorded": 0,
+    "reports_without_full_text_decision": [
+      "R006",
+      "R012",
+      "R029",
+      "R084",
+      "R088",
+      "R094"
+    ],
+    "included": 20
+  },
+  "agreement": {
+    "all_records": {
+      "n": 96,
+      "both_include": 20,
+      "r1_only": 1,
+      "r2_only": 6,
+      "both_exclude": 69,
+      "observed_agreement": 0.9270833333333334,
+      "expected_agreement": 0.62890625,
+      "kappa": 0.8035087719298246,
+      "standard_error": 0.07150781926377904,
+      "ci95": [
+        0.6633534461728177,
+        0.9436640976868316
+      ],
+      "pabak": 0.8541666666666667
+    },
+    "Calibration": {
+      "n": 10,
+      "both_include": 3,
+      "r1_only": 0,
+      "r2_only": 2,
+      "both_exclude": 5,
+      "observed_agreement": 0.8,
+      "expected_agreement": 0.5,
+      "kappa": 0.6000000000000001,
+      "standard_error": 0.25298221281347033,
+      "ci95": [
+        0.10415486288559828,
+        1.0958451371144018
+      ],
+      "pabak": 0.6000000000000001
+    },
+    "Kappa sample": {
+      "n": 60,
+      "both_include": 12,
+      "r1_only": 1,
+      "r2_only": 1,
+      "both_exclude": 46,
+      "observed_agreement": 0.9666666666666667,
+      "expected_agreement": 0.6605555555555556,
+      "kappa": 0.9018003273322422,
+      "standard_error": 0.06827055192999741,
+      "ci95": [
+        0.7679900455494473,
+        1.0356106091150372
+      ],
+      "pabak": 0.9333333333333333
+    },
+    "Remaining records": {
+      "n": 26,
+      "both_include": 5,
+      "r1_only": 0,
+      "r2_only": 3,
+      "both_exclude": 18,
+      "observed_agreement": 0.8846153846153846,
+      "expected_agreement": 0.6183431952662722,
+      "kappa": 0.6976744186046511,
+      "standard_error": 0.16416913631432076,
+      "ci95": [
+        0.3759029114285824,
+        1.0194459257807198
+      ],
+      "pabak": 0.7692307692307692
+    }
+  },
+  "charting": {
+    "included_by_database": {
+      "Scopus": 9,
+      "Lens": 11
+    },
+    "validity_counts": {
+      "content": 20,
+      "construct": 1,
+      "reliability": 2,
+      "criterion": 0
+    },
+    "validity_index_distribution": {
+      "1": 18,
+      "2": 1,
+      "3": 1
+    },
+    "domain_coverage": {
+      "d1_governance": {
+        "n": 15,
+        "percent": 75.0,
+        "wilson_ci95": [
+          0.531299122381256,
+          0.8881382985923343
+        ]
+      },
+      "d2_business_case": {
+        "n": 15,
+        "percent": 75.0,
+        "wilson_ci95": [
+          0.531299122381256,
+          0.8881382985923343
+        ]
+      },
+      "d3_life_cycle": {
+        "n": 15,
+        "percent": 75.0,
+        "wilson_ci95": [
+          0.531299122381256,
+          0.8881382985923343
+        ]
+      },
+      "d4_integrated_planning": {
+        "n": 17,
+        "percent": 85.0,
+        "wilson_ci95": [
+          0.6395811352592431,
+          0.9476312541037835
+        ]
+      },
+      "d5_resources": {
+        "n": 6,
+        "percent": 30.0,
+        "wilson_ci95": [
+          0.1454772448676043,
+          0.5189728183535235
+        ]
+      },
+      "d6_stakeholders": {
+        "n": 8,
+        "percent": 40.0,
+        "wilson_ci95": [
+          0.21880653237281705,
+          0.6134184992377469
+        ]
+      },
+      "d7_risks": {
+        "n": 5,
+        "percent": 25.0,
+        "wilson_ci95": [
+          0.11186170140766569,
+          0.468700877618744
+        ]
+      },
+      "d8_control": {
+        "n": 19,
+        "percent": 95.0,
+        "wilson_ci95": [
+          0.763868806553258,
+          0.9911185511992047
+        ]
+      },
+      "d9_organizational_change": {
+        "n": 0,
+        "percent": 0.0,
+        "wilson_ci95": [
+          0,
+          0.16112515805281938
+        ]
+      },
+      "d10_benefits": {
+        "n": 4,
+        "percent": 20.0,
+        "wilson_ci95": [
+          0.08065766257979806,
+          0.41601743225189364
+        ]
+      }
+    }
+  }
+}

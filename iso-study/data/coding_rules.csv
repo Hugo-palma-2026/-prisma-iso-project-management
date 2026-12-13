@@ -1,0 +1,7 @@
+Variable,Rule
+Screening decision,"Include, exclude or uncertain; uncertainty counts as inclusion for kappa"
+Included (F),1 if the document was included; 0 otherwise
+Validity evidence,1 if the component is reported with an explicit method and result
+IEV,"Sum of the four components (content, construct, reliability, criterion)"
+Domains D1–D10,1 if the document addresses the operational question for the domain (T1)
+Breadth,Number of domains addressed divided by 10

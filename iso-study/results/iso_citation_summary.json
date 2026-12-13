@@ -1,0 +1,16 @@
+{
+  "included_documents": 20,
+  "documents_cited": 9,
+  "documents_cited_by_database": {
+    "Lens": 3,
+    "Scopus": 6
+  },
+  "citations_total": 51,
+  "median_citations": 0.0,
+  "mean_validity_evidence_index": 1.15,
+  "spearman_citations_vs_validity": 0.030874495613488533,
+  "spearman_citations_vs_domain_breadth": 0.05196998829109806,
+  "citation_validity_permutation_p": 0.940850591494085,
+  "permutations": 100000,
+  "reconstruction_seed": 20261212
+}

@@ -1,0 +1,3 @@
+database,interface,search_query,search_date_status
+Scopus,Advanced Search,"TITLE-ABS-KEY((""ISO 21500"" OR ""ISO21500"" OR ""ISO 21500:2021"" OR ""ISO 21502"" OR ""ISO 21502:2020"" OR ""ISO 10006"" OR ""ISO 10006:2017"") AND project*) AND PUBYEAR > 2019 AND PUBYEAR < 2027",To be confirmed
+Lens,Scholarly Works,"(title:(""ISO 21500"" OR ""ISO21500"" OR ""ISO 21500:2021"" OR ""ISO 21502"" OR ""ISO 21502:2020"" OR ""ISO 10006"" OR ""ISO 10006:2017"") OR abstract:(""ISO 21500"" OR ""ISO21500"" OR ""ISO 21500:2021"" OR ""ISO 21502"" OR ""ISO 21502:2020"" OR ""ISO 10006"" OR ""ISO 10006:2017"")) AND (title:(project*) OR abstract:(project*))",To be confirmed

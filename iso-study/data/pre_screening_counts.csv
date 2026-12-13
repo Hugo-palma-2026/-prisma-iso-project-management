@@ -1,0 +1,9 @@
+stage,scopus,lens
+identified,81,254
+ineligible_document_type,12,68
+missing_lens_type_outside_period,0,56
+ineligible_language,5,0
+outside_2020_2026,31,42
+eligible_before_deduplication,33,88
+duplicates,0,25
+manual_screening,33,63

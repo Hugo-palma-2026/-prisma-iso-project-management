@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="975" height="643" viewBox="0 0 975 643" role="img" aria-labelledby="flow-title" font-family="Arial,sans-serif" font-size="15" fill="#162d45">
+<title id="flow-title">PRISMA 2020 flow for the ISO project management alignment review</title>
+<style>.arrow{fill:none;stroke:#234669;stroke-width:1.5;marker-end:url(#arrow)}</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#234669"/></marker></defs>
+<rect width="975" height="643" fill="#fff"/>
+<text x="25" y="33" font-size="21" font-weight="bold">PRISMA 2020 flow for the ISO alignment review</text>
+<rect x="25" y="58" width="390" height="93" rx="6" fill="#f6f9fd" stroke="#234669"/>
+<text x="39" y="85" font-weight="bold">Records identified from databases (n = 335)</text>
+<text x="39" y="108" font-weight="normal">Scopus (n = 81)</text>
+<text x="39" y="131" font-weight="normal">Lens (n = 254)</text>
+<rect x="460" y="58" width="490" height="139" rx="6" fill="#f6f9fd" stroke="#234669"/>
+<text x="474" y="85" font-weight="bold">Duplicates removed (n = 25)</text>
+<text x="474" y="108" font-weight="normal">Marked ineligible by automation (n = 158)</text>
+<text x="474" y="131" font-weight="normal">Document type = 80, language = 5, period = 73</text>
+<text x="474" y="154" font-weight="normal">Removed for other reasons (n = 56)</text>
+<text x="474" y="177" font-weight="normal">Lens records outside the period with missing type</text>
+<path d="M415 81H456" class="arrow"/>
+<rect x="25" y="221" width="390" height="47" rx="6" fill="#f6f9fd" stroke="#234669"/>
+<text x="39" y="248" font-weight="bold">Records screened (n = 96)</text>
+<rect x="460" y="221" width="490" height="162" rx="6" fill="#f6f9fd" stroke="#234669"/>
+<text x="474" y="248" font-weight="bold">Records excluded (n = 70)</text>
+<text x="474" y="271" font-weight="normal">Standard mentioned only in passing (n = 41)</text>
+<text x="474" y="294" font-weight="normal">Out of scope (n = 16)</text>
+<text x="474" y="317" font-weight="normal">Ineligible document type (n = 9)</text>
+<text x="474" y="340" font-weight="normal">Abstract or full text unavailable (n = 3)</text>
+<text x="474" y="363" font-weight="normal">Reason not recorded (n = 1)</text>
+<path d="M415 244H456" class="arrow"/>
+<path d="M220 151V217" class="arrow"/>
+<rect x="25" y="407" width="390" height="47" rx="6" fill="#f6f9fd" stroke="#234669"/>
+<text x="39" y="434" font-weight="bold">Reports sought for retrieval (n = 26)</text>
+<rect x="460" y="407" width="490" height="70" rx="6" fill="#f6f9fd" stroke="#234669"/>
+<text x="474" y="434" font-weight="bold">Reports not retrieved (n = 0 recorded)</text>
+<text x="474" y="457" font-weight="normal">Reports without a recorded full-text decision (n = 6)</text>
+<path d="M415 430H456" class="arrow"/>
+<path d="M220 268V403" class="arrow"/>
+<rect x="25" y="501" width="390" height="47" rx="6" fill="#f6f9fd" stroke="#234669"/>
+<text x="39" y="528" font-weight="bold">Reports assessed and coded (n = 20)</text>
+<rect x="460" y="501" width="490" height="47" rx="6" fill="#f6f9fd" stroke="#234669"/>
+<text x="474" y="528" font-weight="bold">Reports excluded after full-text assessment (n = 0)</text>
+<path d="M415 524H456" class="arrow"/>
+<path d="M220 454V497" class="arrow"/>
+<rect x="25" y="572" width="390" height="47" rx="6" fill="#f6f9fd" stroke="#234669"/>
+<text x="39" y="599" font-weight="bold">Documents included (n = 20)</text>
+<path d="M220 548V568" class="arrow"/>
+</svg>

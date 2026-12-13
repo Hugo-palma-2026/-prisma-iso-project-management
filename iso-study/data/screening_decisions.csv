@@ -1,0 +1,97 @@
+record_id,batch,database,year,doi,reviewer_1,reviewer_2,consensus,exclusion_reason,full_text_status
+R001,Kappa sample,Scopus,2022,10.37394/23203.2022.17.42,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R002,Remaining records,Scopus,2022,10.51173/jt.v4i3.514,Include,Include,Include,,Assessed and coded
+R003,Remaining records,Scopus,2025,10.31026/j.eng.2025.11.11,Include,Include,Include,,Assessed and coded
+R004,Kappa sample,Scopus,2020,10.1088/1757-899x/753/5/052062,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R005,Kappa sample,Scopus,2021,10.1109/sist50301.2021.9465900,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R006,Calibration,Scopus,2025,10.22495/cbsrv6i3art7,Exclude,Doubt,Doubt,Standard mentioned only in passing,No recorded full-text decision
+R007,Remaining records,Scopus,2023,10.1007/978-3-031-34629-3_19,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R008,Remaining records,Scopus,2022,10.1108/ijqrm-10-2020-0353,Include,Include,Include,,Assessed and coded
+R009,Calibration,Scopus,2026,10.1108/ijoa-05-2025-5499,Include,Include,Include,,Assessed and coded
+R010,Kappa sample,Scopus,2020,,Include,Include,Include,,Assessed and coded
+R011,Calibration,Scopus,2026,10.1088/1755-1315/1672/1/012039,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R012,Kappa sample,Scopus,2022,10.15388/22-infor488,Exclude,Doubt,Doubt,Out of scope,No recorded full-text decision
+R013,Kappa sample,Scopus,2024,10.1016/j.plas.2023.100105,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R014,Calibration,Scopus,2022,10.1109/comsci55378.2022.9912583,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R015,Kappa sample,Scopus,2026,10.1108/bij-01-2025-0071,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R016,Kappa sample,Scopus,2024,,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract
+R017,Kappa sample,Scopus,2025,10.1177/21582440251355046,Include,Include,Include,,Assessed and coded
+R018,Kappa sample,Scopus,2024,10.56294/sctconf2024928,Include,Include,Include,,Assessed and coded
+R019,Calibration,Scopus,2023,10.26668/businessreview/2023.v8i4.1293,Include,Include,Include,,Assessed and coded
+R020,Kappa sample,Scopus,2022,10.1186/s44147-022-00112-5,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R021,Remaining records,Scopus,2025,10.1038/s41598-025-19170-9,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R022,Kappa sample,Scopus,2021,10.3390/sym13050763,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract
+R023,Kappa sample,Scopus,2026,10.1109/sist61674.2026.11596320,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract
+R024,Kappa sample,Scopus,2026,10.1080/17581206.2026.2697787,Exclude,Exclude,Exclude,Abstract or full text unavailable,Excluded at title and abstract
+R025,Kappa sample,Scopus,2024,10.14569/ijacsa.2024.0150697,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R026,Kappa sample,Scopus,2021,10.19255/jmpm02607,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R027,Remaining records,Scopus,2024,10.1007/978-3-031-59703-9_3,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R028,Remaining records,Scopus,2020,10.1109/ice/itmc49519.2020.9198632,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract
+R029,Remaining records,Scopus,2021,10.1016/j.procs.2021.12.088,Exclude,Doubt,Doubt,Abstract or full text unavailable,No recorded full-text decision
+R030,Remaining records,Scopus,2026,10.18687/laccei2026.1.1.2723,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract
+R031,Kappa sample,Scopus,2026,10.1007/978-3-031-93580-0_1,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R032,Kappa sample,Scopus,2024,10.1051/e3sconf/202456701013,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R033,Kappa sample,Scopus,2023,10.1177/87569728231152419,Include,Include,Include,,Assessed and coded
+R034,Remaining records,Lens,2026,10.26425/3034-6916-2025-1-4-23-35,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R035,Kappa sample,Lens,2020,10.54660/.ijmrge.2020.1.2.183-192,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R036,Kappa sample,Lens,2020,10.36627/2075-1214-2020-2-2-146-153,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R037,Kappa sample,Lens,2023,10.31649/ins.2023.1.133.139,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R038,Kappa sample,Lens,2023,10.33412/rev-ric.v9.1.3660,Include,Doubt,Include,,Assessed and coded
+R039,Remaining records,Lens,2021,10.32347/2412-9933.2021.45.43-49,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R040,Kappa sample,Lens,2025,10.54929/3041-2390-2025-04-01-12,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R041,Kappa sample,Lens,2021,10.18041/1909-2458/ingeniare.27.6613,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract
+R042,Kappa sample,Lens,2025,10.7759/cureus.100512,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R043,Kappa sample,Lens,2024,10.46799/ijssr.v4i10.1087,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R044,Kappa sample,Lens,2022,10.33111/mise.102.10,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R045,Kappa sample,Lens,2022,10.53730/ijhs.v6ns4.12209,Include,Exclude,Exclude,,Excluded at title and abstract
+R046,Kappa sample,Lens,2026,10.5281/zenodo.19819026; 10.5281/zenodo.19819027; 10.5281/zenodo.19819332; 10.5281/zenodo.19819663; 10.5281/zenodo.19819733,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R047,Kappa sample,Lens,2020,10.33552/ctcse.2020.05.000620,Exclude,Exclude,Exclude,Abstract or full text unavailable,Excluded at title and abstract
+R048,Kappa sample,Lens,2023,10.32782/2224-6282/188-24,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract
+R049,Remaining records,Lens,2026,10.5281/zenodo.21739575; 10.5281/zenodo.21739576; 10.5281/zenodo.21739676; 10.5281/zenodo.21739886,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R050,Kappa sample,Lens,2025,10.14710/mkts.v31i2.75681,Include,Include,Include,,Assessed and coded
+R051,Kappa sample,Lens,2022,10.51965/20767919_2022_2_1_23,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R052,Remaining records,Lens,2026,10.5281/zenodo.19820354; 10.5281/zenodo.19820355; 10.5281/zenodo.19820480,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R053,Kappa sample,Lens,2026,10.21045/1811-0185-2026-9-134-140,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R054,Kappa sample,Lens,2021,10.30525/978-9934-26-076-6-1,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R055,Remaining records,Lens,2023,10.32347/2412-9933.2023.55.38-45,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R056,Kappa sample,Lens,2020,10.33422/6th.omeaconf.2020.09.213,Doubt,Include,Include,,Assessed and coded
+R057,Remaining records,Lens,2026,10.32782/business-navigator.85-95,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R058,Kappa sample,Lens,2021,10.62456/jmem.2021.03.031,Include,Include,Include,,Assessed and coded
+R059,Kappa sample,Lens,2025,10.32782/easterneurope.47-8,Exclude,Exclude,Exclude,Abstract or full text unavailable,Excluded at title and abstract
+R060,Calibration,Lens,2021,10.18041/1909-2458/ingeniare.27.6618,Include,Include,Include,,Assessed and coded
+R061,Kappa sample,Lens,2026,10.65631/jfd.1(37).2026.40,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R062,Kappa sample,Lens,2024,10.36059/978-966-397-365-4-29,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R063,Kappa sample,Lens,2026,10.5281/zenodo.19819750; 10.5281/zenodo.19819751; 10.5281/zenodo.19819880,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R064,Kappa sample,Lens,2022,10.47750/jett.2022.13.05.047,Include,Include,Include,,Assessed and coded
+R065,Kappa sample,Lens,2025,10.56889/ovfe2820,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R066,Kappa sample,Lens,2026,10.5281/zenodo.20055866; 10.5281/zenodo.20055867,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R067,Calibration,Lens,2022,10.37279/2519-4453-2021-4-91-101,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R068,Kappa sample,Lens,2025,10.30785/mbud.1661373,Include,Include,Include,,Assessed and coded
+R069,Kappa sample,Lens,2023,10.32347/2707-501x.2023.52(2).250-268,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R070,Remaining records,Lens,2026,10.67294/askcb935,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R071,Kappa sample,Lens,2022,10.1088/1757-899x/1218/1/012036,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R072,Kappa sample,Lens,2024,10.52058/3041-1254-2024-4(4)-307-317,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R073,Kappa sample,Lens,2024,10.32782/business-navigator.77-6,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R074,Kappa sample,Lens,2026,10.34218/jciet_12_01_001,Include,Include,Include,,Assessed and coded
+R075,Kappa sample,Lens,2025,10.31926/recent.2025.77.282,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R076,Remaining records,Lens,2025,10.52340/gs.2025.07.03.33,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R077,Remaining records,Lens,2022,10.51173/jt.v4i4.515,Include,Include,Include,,Assessed and coded
+R078,Remaining records,Lens,2021,10.24215/23143738e093,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R079,Kappa sample,Lens,2026,10.52076/eacad-v7i2.708,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R080,Kappa sample,Lens,2026,10.32347/2412-9933.2026.65.14-21,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R081,Kappa sample,Lens,2024,10.1111/gove.12904,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract
+R082,Kappa sample,Lens,2024,10.32347/2412-9933.2024.57.51-61,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R083,Calibration,Lens,2025,10.26565/2311-2379-2025-108-13,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R084,Calibration,Lens,2026,10.14498/tech.2026.1.3,Exclude,Doubt,Doubt,Ineligible document type,No recorded full-text decision
+R085,Remaining records,Lens,2021,10.20998/2413-3000.2021.3.5,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R086,Kappa sample,Lens,2023,10.26754/cinaic.2023.0094,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R087,Remaining records,Lens,2023,10.18287/2542-0461-2023-14-1-7-18,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R088,Remaining records,Lens,2023,10.3280/pm2023-053010,Exclude,Doubt,Doubt,Ineligible document type,No recorded full-text decision
+R089,Calibration,Lens,2025,10.32347/2412-9933.2025.64.128-137,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R090,Kappa sample,Lens,2026,10.30686/1609-9192-2026-4-74-82,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R091,Kappa sample,Lens,2026,10.31732/2663-2209-2026-83-242-255,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract
+R092,Kappa sample,Lens,2026,10.35992/pdm.v7i2.4149.,Include,Include,Include,,Assessed and coded
+R093,Remaining records,Lens,2020,,Include,Include,Include,,Assessed and coded
+R094,Remaining records,Lens,2020,,Exclude,Doubt,Doubt,Out of scope,No recorded full-text decision
+R095,Remaining records,Lens,2020,,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract
+R096,Remaining records,Lens,2021,,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract
