@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PRISMA Automatic | ISO 21500 and ISO 10006</title>
+<style>
+:root{--bg:#f4f6f9;--fg:#15202b;--card:#fff;--mut:#5b6b7b;--ac:#1f5f9e;--line:#d5dce4;--ok:#1d7a4a;--warn:#b26a00}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1720;--fg:#e6edf3;--card:#18232f;--mut:#93a4b4;--ac:#5aa9ea;--line:#2b3a49;--ok:#4cc38a;--warn:#e0a13a}}
+:root[data-theme="dark"]{--bg:#0f1720;--fg:#e6edf3;--card:#18232f;--mut:#93a4b4;--ac:#5aa9ea;--line:#2b3a49;--ok:#4cc38a;--warn:#e0a13a}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:4px 0}h2{font-size:16px;margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.n{background:var(--ac);color:#fff;border-radius:50%;width:24px;height:24px;display:inline-grid;place-items:center;font-size:13px;flex:none}
+.sub{color:var(--mut);margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px}
+label{display:block;font-size:12.5px;color:var(--mut);margin:8px 0 3px}
+input,textarea,select{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
+textarea{min-height:60px;resize:vertical}
+.g{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+button{background:var(--ac);color:#fff;border:0;border-radius:8px;padding:10px 14px;font:inherit;font-weight:600;cursor:pointer}
+button.s{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.drop{border:2px dashed var(--line);border-radius:12px;padding:22px;text-align:center;color:var(--mut);cursor:pointer}
+.drop.on{border-color:var(--ac);background:var(--bg)}
+.f{display:grid;grid-template-columns:1fr 150px 70px;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line);font-size:13.5px}
+.f b{overflow-wrap:anywhere}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:10px 0}
+.k div{background:var(--bg);border-radius:10px;padding:8px;text-align:center}.k b{display:block;font-size:20px;color:var(--ac)}.k span{font-size:11.5px;color:var(--mut)}
+.sc{overflow-x:auto;background:#fff;border-radius:10px;border:1px solid var(--line)}.sc svg{min-width:560px;width:100%;display:block}
+.ck{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:13.5px}.ck div{padding:4px 0;border-top:1px solid var(--line)}
+.ok{color:var(--ok);font-weight:600}.pe{color:var(--warn)}
+#pro{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg);font-size:14px;max-height:420px;overflow:auto}
+#pro h3{margin:12px 0 4px;font-size:15px}#pro p{margin:4px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.hide{display:none}
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #af6627; outline-offset: 2px; }
+a { color: var(--ac); }
+summary { cursor: pointer; font-weight: 650; margin: .55rem 0; }
+h3 { font-size: 1rem; }
+button:disabled { opacity: .65; cursor: progress; }
+button.drop { background: var(--bg); width: 100%; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--bg); padding: .65rem; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 500px; text-align: left; margin: .8rem 0; }
+th, td { border-bottom: 1px solid var(--line); padding: .45rem .55rem; }
+dt { font-size: .9rem; color: var(--mut); }
+dd { font-size: 1.28rem; margin: 0; font-weight: 650; color: var(--ac); }
+#pro { max-height: none; }
+
+</style>
+</head><body><main>
+<h1>PRISMA Automatic</h1>
+<p class="sub">A Scientometric Mapping of How the Alignment of Project Management with ISO 21500 and ISO 10006 Is Assessed (2020–2026)</p>
+<p id="error" role="alert" hidden></p>
+
+<section class="card"><h2><span class="n">1</span> Research questions and eligibility</h2>
+<details><summary>Research questions</summary>
+<ol>
+<li>How has research on the application and assessment of the standards grown and been structured?</li>
+<li>What instruments, domains, scales and evidence requirements are used to assess alignment?</li>
+<li>What validity evidence is reported, and how is it associated with citations?</li>
+<li>Which of the ten project management domains, sectors and regions remain uncovered?</li>
+</ol></details>
+<details><summary>Eligibility and database search strategies</summary>
+<p>Eligible studies address the application, assessment or measurement of alignment, compliance or implementation of ISO 21500, ISO 21502 or ISO 10006 in organisations. The retrieval period was 2020–2026. The review considered journal articles, reviews and conference papers in English or Spanish. Reviewers assessed relevance and whether the standard was mentioned only in passing.</p>
+<p>Core Scopus and Lens records are processed using the database-specific type rules, the Scopus language filter and publication years before duplicate removal. An eligible Scopus record is retained for a cross-source duplicate. Two reviewers independently assess title and abstract. Exact search dates and OSF registration details require author confirmation.</p>
+<div id="queries"></div>
+</details></section>
+
+<section class="card"><h2><span class="n">2</span> Import database exports</h2>
+<p class="sub">Select the original core Scopus and Lens CSV exports to reproduce the counts before manual screening. Files are processed locally in your browser.</p>
+<button type="button" class="drop" id="drop">Choose or drop the two core CSV files here</button>
+<input type="file" id="picker" accept=".csv,text/csv" multiple hidden>
+<form id="verify">
+<div class="g">
+<label for="scopus">Scopus core CSV<input type="file" id="scopus" accept=".csv,text/csv"></label>
+<label for="lens">Lens core CSV<input type="file" id="lens" accept=".csv,text/csv"></label>
+</div>
+<p id="selected-files" class="sub" aria-live="polite"></p>
+<div class="row"><button type="submit">Process and compare with the archive</button><button type="button" class="s" id="clear">Clear files</button></div>
+</form>
+<p id="verification" role="status"></p>
+<pre id="differences" hidden></pre>
+<div id="audit-panel" hidden>
+<h3>Imported pre-screening results</h3>
+<div class="scroll" id="imported-counts"></div>
+<button type="button" class="s" id="download-import">Download imported counts (.csv)</button>
+</div>
+</section>
+
+<section class="card"><h2><span class="n">3</span> Archived review results</h2>
+<p class="sub">Manual decisions and coding are taken from the completed review files.</p>
+<dl id="headline" class="k"></dl>
+<details><summary>Source counts and screening decisions</summary>
+<div id="counts" class="scroll"></div><div id="decisions"></div>
+</details></section>
+
+<section class="card"><h2><span class="n">4</span> PRISMA 2020 flow diagram</h2>
+<div class="sc" id="fw"></div>
+<div class="row">
+<button class="s" type="button" id="download-flow">Download diagram (.svg)</button>
+<button class="s" type="button" id="download-log">Download screening decisions (.csv)</button>
+<button class="s" type="button" id="download-audit">Download review audit (.json)</button>
+</div></section>
+
+<section class="card"><h2><span class="n">κ</span> Reviewer agreement</h2>
+<dl id="agreement" class="k"></dl>
+<p>Binary agreement counts Doubt as Include. Calibration κ was 0.600 against a threshold of 0.70. The screening record contains no repeated calibration.</p>
+<details><summary>Reviewer agreement table</summary><div id="agreement-table" class="scroll"></div></details></section>
+
+<section class="card"><h2><span class="n">5</span> Study methods and protocol summary</h2>
+<div id="pro"></div>
+<div class="row">
+<button type="button" id="download-report">Download summary (.html)</button>
+<button type="button" class="s" id="download-text">Download summary (.md)</button>
+<button type="button" class="s" id="download-coding">Download included-document coding (.csv)</button>
+</div>
+</section>
+
+<section class="card"><h2><span class="n">6</span> PRISMA 2020 reporting checklist</h2>
+<p>The reporting checklist is supplied as Supplement S4. Registration, exact search dates and author disclosures are reported according to the supplied manuscript and accompanying files.</p>
+
+</section>
+</main>
+<script>
+const ISO_REVIEW_DATA = {
+  "screening": "record_id,batch,database,year,doi,reviewer_1,reviewer_2,consensus,exclusion_reason,full_text_status\nR001,Kappa sample,Scopus,2022,10.37394/23203.2022.17.42,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR002,Remaining records,Scopus,2022,10.51173/jt.v4i3.514,Include,Include,Include,,Assessed and coded\nR003,Remaining records,Scopus,2025,10.31026/j.eng.2025.11.11,Include,Include,Include,,Assessed and coded\nR004,Kappa sample,Scopus,2020,10.1088/1757-899x/753/5/052062,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR005,Kappa sample,Scopus,2021,10.1109/sist50301.2021.9465900,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR006,Calibration,Scopus,2025,10.22495/cbsrv6i3art7,Exclude,Doubt,Doubt,Standard mentioned only in passing,No recorded full-text decision\nR007,Remaining records,Scopus,2023,10.1007/978-3-031-34629-3_19,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR008,Remaining records,Scopus,2022,10.1108/ijqrm-10-2020-0353,Include,Include,Include,,Assessed and coded\nR009,Calibration,Scopus,2026,10.1108/ijoa-05-2025-5499,Include,Include,Include,,Assessed and coded\nR010,Kappa sample,Scopus,2020,,Include,Include,Include,,Assessed and coded\nR011,Calibration,Scopus,2026,10.1088/1755-1315/1672/1/012039,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR012,Kappa sample,Scopus,2022,10.15388/22-infor488,Exclude,Doubt,Doubt,Out of scope,No recorded full-text decision\nR013,Kappa sample,Scopus,2024,10.1016/j.plas.2023.100105,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR014,Calibration,Scopus,2022,10.1109/comsci55378.2022.9912583,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR015,Kappa sample,Scopus,2026,10.1108/bij-01-2025-0071,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR016,Kappa sample,Scopus,2024,,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract\nR017,Kappa sample,Scopus,2025,10.1177/21582440251355046,Include,Include,Include,,Assessed and coded\nR018,Kappa sample,Scopus,2024,10.56294/sctconf2024928,Include,Include,Include,,Assessed and coded\nR019,Calibration,Scopus,2023,10.26668/businessreview/2023.v8i4.1293,Include,Include,Include,,Assessed and coded\nR020,Kappa sample,Scopus,2022,10.1186/s44147-022-00112-5,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR021,Remaining records,Scopus,2025,10.1038/s41598-025-19170-9,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR022,Kappa sample,Scopus,2021,10.3390/sym13050763,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract\nR023,Kappa sample,Scopus,2026,10.1109/sist61674.2026.11596320,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract\nR024,Kappa sample,Scopus,2026,10.1080/17581206.2026.2697787,Exclude,Exclude,Exclude,Abstract or full text unavailable,Excluded at title and abstract\nR025,Kappa sample,Scopus,2024,10.14569/ijacsa.2024.0150697,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR026,Kappa sample,Scopus,2021,10.19255/jmpm02607,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR027,Remaining records,Scopus,2024,10.1007/978-3-031-59703-9_3,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR028,Remaining records,Scopus,2020,10.1109/ice/itmc49519.2020.9198632,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract\nR029,Remaining records,Scopus,2021,10.1016/j.procs.2021.12.088,Exclude,Doubt,Doubt,Abstract or full text unavailable,No recorded full-text decision\nR030,Remaining records,Scopus,2026,10.18687/laccei2026.1.1.2723,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract\nR031,Kappa sample,Scopus,2026,10.1007/978-3-031-93580-0_1,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR032,Kappa sample,Scopus,2024,10.1051/e3sconf/202456701013,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR033,Kappa sample,Scopus,2023,10.1177/87569728231152419,Include,Include,Include,,Assessed and coded\nR034,Remaining records,Lens,2026,10.26425/3034-6916-2025-1-4-23-35,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR035,Kappa sample,Lens,2020,10.54660/.ijmrge.2020.1.2.183-192,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR036,Kappa sample,Lens,2020,10.36627/2075-1214-2020-2-2-146-153,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR037,Kappa sample,Lens,2023,10.31649/ins.2023.1.133.139,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR038,Kappa sample,Lens,2023,10.33412/rev-ric.v9.1.3660,Include,Doubt,Include,,Assessed and coded\nR039,Remaining records,Lens,2021,10.32347/2412-9933.2021.45.43-49,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR040,Kappa sample,Lens,2025,10.54929/3041-2390-2025-04-01-12,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR041,Kappa sample,Lens,2021,10.18041/1909-2458/ingeniare.27.6613,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract\nR042,Kappa sample,Lens,2025,10.7759/cureus.100512,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR043,Kappa sample,Lens,2024,10.46799/ijssr.v4i10.1087,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR044,Kappa sample,Lens,2022,10.33111/mise.102.10,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR045,Kappa sample,Lens,2022,10.53730/ijhs.v6ns4.12209,Include,Exclude,Exclude,,Excluded at title and abstract\nR046,Kappa sample,Lens,2026,10.5281/zenodo.19819026; 10.5281/zenodo.19819027; 10.5281/zenodo.19819332; 10.5281/zenodo.19819663; 10.5281/zenodo.19819733,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR047,Kappa sample,Lens,2020,10.33552/ctcse.2020.05.000620,Exclude,Exclude,Exclude,Abstract or full text unavailable,Excluded at title and abstract\nR048,Kappa sample,Lens,2023,10.32782/2224-6282/188-24,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract\nR049,Remaining records,Lens,2026,10.5281/zenodo.21739575; 10.5281/zenodo.21739576; 10.5281/zenodo.21739676; 10.5281/zenodo.21739886,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR050,Kappa sample,Lens,2025,10.14710/mkts.v31i2.75681,Include,Include,Include,,Assessed and coded\nR051,Kappa sample,Lens,2022,10.51965/20767919_2022_2_1_23,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR052,Remaining records,Lens,2026,10.5281/zenodo.19820354; 10.5281/zenodo.19820355; 10.5281/zenodo.19820480,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR053,Kappa sample,Lens,2026,10.21045/1811-0185-2026-9-134-140,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR054,Kappa sample,Lens,2021,10.30525/978-9934-26-076-6-1,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR055,Remaining records,Lens,2023,10.32347/2412-9933.2023.55.38-45,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR056,Kappa sample,Lens,2020,10.33422/6th.omeaconf.2020.09.213,Doubt,Include,Include,,Assessed and coded\nR057,Remaining records,Lens,2026,10.32782/business-navigator.85-95,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR058,Kappa sample,Lens,2021,10.62456/jmem.2021.03.031,Include,Include,Include,,Assessed and coded\nR059,Kappa sample,Lens,2025,10.32782/easterneurope.47-8,Exclude,Exclude,Exclude,Abstract or full text unavailable,Excluded at title and abstract\nR060,Calibration,Lens,2021,10.18041/1909-2458/ingeniare.27.6618,Include,Include,Include,,Assessed and coded\nR061,Kappa sample,Lens,2026,10.65631/jfd.1(37).2026.40,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR062,Kappa sample,Lens,2024,10.36059/978-966-397-365-4-29,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR063,Kappa sample,Lens,2026,10.5281/zenodo.19819750; 10.5281/zenodo.19819751; 10.5281/zenodo.19819880,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR064,Kappa sample,Lens,2022,10.47750/jett.2022.13.05.047,Include,Include,Include,,Assessed and coded\nR065,Kappa sample,Lens,2025,10.56889/ovfe2820,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR066,Kappa sample,Lens,2026,10.5281/zenodo.20055866; 10.5281/zenodo.20055867,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR067,Calibration,Lens,2022,10.37279/2519-4453-2021-4-91-101,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR068,Kappa sample,Lens,2025,10.30785/mbud.1661373,Include,Include,Include,,Assessed and coded\nR069,Kappa sample,Lens,2023,10.32347/2707-501x.2023.52(2).250-268,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR070,Remaining records,Lens,2026,10.67294/askcb935,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR071,Kappa sample,Lens,2022,10.1088/1757-899x/1218/1/012036,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR072,Kappa sample,Lens,2024,10.52058/3041-1254-2024-4(4)-307-317,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR073,Kappa sample,Lens,2024,10.32782/business-navigator.77-6,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR074,Kappa sample,Lens,2026,10.34218/jciet_12_01_001,Include,Include,Include,,Assessed and coded\nR075,Kappa sample,Lens,2025,10.31926/recent.2025.77.282,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR076,Remaining records,Lens,2025,10.52340/gs.2025.07.03.33,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR077,Remaining records,Lens,2022,10.51173/jt.v4i4.515,Include,Include,Include,,Assessed and coded\nR078,Remaining records,Lens,2021,10.24215/23143738e093,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR079,Kappa sample,Lens,2026,10.52076/eacad-v7i2.708,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR080,Kappa sample,Lens,2026,10.32347/2412-9933.2026.65.14-21,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR081,Kappa sample,Lens,2024,10.1111/gove.12904,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract\nR082,Kappa sample,Lens,2024,10.32347/2412-9933.2024.57.51-61,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR083,Calibration,Lens,2025,10.26565/2311-2379-2025-108-13,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR084,Calibration,Lens,2026,10.14498/tech.2026.1.3,Exclude,Doubt,Doubt,Ineligible document type,No recorded full-text decision\nR085,Remaining records,Lens,2021,10.20998/2413-3000.2021.3.5,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR086,Kappa sample,Lens,2023,10.26754/cinaic.2023.0094,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR087,Remaining records,Lens,2023,10.18287/2542-0461-2023-14-1-7-18,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR088,Remaining records,Lens,2023,10.3280/pm2023-053010,Exclude,Doubt,Doubt,Ineligible document type,No recorded full-text decision\nR089,Calibration,Lens,2025,10.32347/2412-9933.2025.64.128-137,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR090,Kappa sample,Lens,2026,10.30686/1609-9192-2026-4-74-82,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR091,Kappa sample,Lens,2026,10.31732/2663-2209-2026-83-242-255,Exclude,Exclude,Exclude,Out of scope,Excluded at title and abstract\nR092,Kappa sample,Lens,2026,10.35992/pdm.v7i2.4149.,Include,Include,Include,,Assessed and coded\nR093,Remaining records,Lens,2020,,Include,Include,Include,,Assessed and coded\nR094,Remaining records,Lens,2020,,Exclude,Doubt,Doubt,Out of scope,No recorded full-text decision\nR095,Remaining records,Lens,2020,,Exclude,Exclude,Exclude,Standard mentioned only in passing,Excluded at title and abstract\nR096,Remaining records,Lens,2021,,Exclude,Exclude,Exclude,Ineligible document type,Excluded at title and abstract\n",
+  "coding": "record_id,database,year,content,construct,reliability,criterion,d1_governance,d2_business_case,d3_life_cycle,d4_integrated_planning,d5_resources,d6_stakeholders,d7_risks,d8_control,d9_organizational_change,d10_benefits\nR002,Scopus,2022,1,0,1,0,0,0,0,1,0,0,1,1,0,0\nR003,Scopus,2025,1,0,0,0,0,0,1,1,0,1,0,1,0,0\nR008,Scopus,2022,1,0,0,0,1,1,1,1,0,1,0,1,0,1\nR009,Scopus,2026,1,0,0,0,1,1,1,1,0,0,0,1,0,1\nR010,Scopus,2020,1,0,0,0,1,1,1,1,1,1,0,1,0,0\nR017,Scopus,2025,1,0,0,0,1,1,1,1,0,0,0,1,0,1\nR018,Scopus,2024,1,0,0,0,1,1,1,1,1,0,0,1,0,0\nR019,Scopus,2023,1,0,0,0,1,1,1,1,0,0,0,1,0,0\nR033,Scopus,2023,1,0,0,0,1,1,0,1,0,1,1,0,0,1\nR038,Lens,2023,1,1,1,0,1,1,1,1,1,1,1,1,0,0\nR050,Lens,2025,1,0,0,0,1,1,1,1,1,1,1,1,0,0\nR056,Lens,2020,1,0,0,0,1,1,1,1,0,0,0,1,0,0\nR058,Lens,2021,1,0,0,0,0,0,0,0,0,0,1,1,0,0\nR060,Lens,2021,1,0,0,0,1,1,1,1,0,0,0,1,0,0\nR064,Lens,2022,1,0,0,0,0,0,0,0,0,0,0,1,0,0\nR068,Lens,2025,1,0,0,0,1,1,1,1,0,0,0,1,0,0\nR074,Lens,2026,1,0,0,0,1,1,1,1,1,1,0,1,0,0\nR077,Lens,2022,1,0,0,0,1,1,1,1,0,0,0,1,0,0\nR092,Lens,2026,1,0,0,0,1,1,1,1,1,1,0,1,0,0\nR093,Lens,2020,1,0,0,0,0,0,0,0,0,0,0,1,0,0\n",
+  "queries": "database,interface,search_query,search_date_status\nScopus,Advanced Search,\"TITLE-ABS-KEY((\"\"ISO 21500\"\" OR \"\"ISO21500\"\" OR \"\"ISO 21500:2021\"\" OR \"\"ISO 21502\"\" OR \"\"ISO 21502:2020\"\" OR \"\"ISO 10006\"\" OR \"\"ISO 10006:2017\"\") AND project*) AND PUBYEAR > 2019 AND PUBYEAR < 2027\",To be confirmed\nLens,Scholarly Works,\"(title:(\"\"ISO 21500\"\" OR \"\"ISO21500\"\" OR \"\"ISO 21500:2021\"\" OR \"\"ISO 21502\"\" OR \"\"ISO 21502:2020\"\" OR \"\"ISO 10006\"\" OR \"\"ISO 10006:2017\"\") OR abstract:(\"\"ISO 21500\"\" OR \"\"ISO21500\"\" OR \"\"ISO 21500:2021\"\" OR \"\"ISO 21502\"\" OR \"\"ISO 21502:2020\"\" OR \"\"ISO 10006\"\" OR \"\"ISO 10006:2017\"\")) AND (title:(project*) OR abstract:(project*))\",To be confirmed\n",
+  "audit": {
+    "identification": {
+      "by_database": {
+        "Scopus": {
+          "identified": 81,
+          "ineligible_document_type": 12,
+          "missing_lens_type_outside_period": 0,
+          "ineligible_language": 5,
+          "outside_2020_2026": 31,
+          "eligible_before_deduplication": 33,
+          "duplicates": 0,
+          "manual_screening": 33
+        },
+        "Lens": {
+          "identified": 254,
+          "ineligible_document_type": 68,
+          "missing_lens_type_outside_period": 56,
+          "ineligible_language": 0,
+          "outside_2020_2026": 42,
+          "eligible_before_deduplication": 88,
+          "duplicates": 25,
+          "manual_screening": 63
+        }
+      },
+      "total": {
+        "identified": 335,
+        "ineligible_document_type": 80,
+        "ineligible_language": 5,
+        "outside_2020_2026": 73,
+        "missing_lens_type_outside_period": 56,
+        "eligible_before_deduplication": 121,
+        "duplicates": 25,
+        "manual_screening": 96
+      }
+    },
+    "screening": {
+      "records_screened": 96,
+      "excluded": 70,
+      "exclusion_reasons": {
+        "Standard mentioned only in passing": 41,
+        "Out of scope": 16,
+        "Ineligible document type": 9,
+        "Abstract or full text unavailable": 3,
+        "Reason not recorded": 1
+      },
+      "reports_sought": 26,
+      "reports_not_retrieved_recorded": 0,
+      "reports_assessed_and_coded": 20,
+      "reports_excluded_after_full_text_recorded": 0,
+      "reports_without_full_text_decision": [
+        "R006",
+        "R012",
+        "R029",
+        "R084",
+        "R088",
+        "R094"
+      ],
+      "included": 20
+    },
+    "agreement": {
+      "all_records": {
+        "n": 96,
+        "both_include": 20,
+        "r1_only": 1,
+        "r2_only": 6,
+        "both_exclude": 69,
+        "observed_agreement": 0.9270833333333334,
+        "expected_agreement": 0.62890625,
+        "kappa": 0.8035087719298246,
+        "standard_error": 0.07150781926377904,
+        "ci95": [
+          0.6633534461728177,
+          0.9436640976868316
+        ],
+        "pabak": 0.8541666666666667
+      },
+      "Calibration": {
+        "n": 10,
+        "both_include": 3,
+        "r1_only": 0,
+        "r2_only": 2,
+        "both_exclude": 5,
+        "observed_agreement": 0.8,
+        "expected_agreement": 0.5,
+        "kappa": 0.6000000000000001,
+        "standard_error": 0.25298221281347033,
+        "ci95": [
+          0.10415486288559828,
+          1.0958451371144018
+        ],
+        "pabak": 0.6000000000000001
+      },
+      "Kappa sample": {
+        "n": 60,
+        "both_include": 12,
+        "r1_only": 1,
+        "r2_only": 1,
+        "both_exclude": 46,
+        "observed_agreement": 0.9666666666666667,
+        "expected_agreement": 0.6605555555555556,
+        "kappa": 0.9018003273322422,
+        "standard_error": 0.06827055192999741,
+        "ci95": [
+          0.7679900455494473,
+          1.0356106091150372
+        ],
+        "pabak": 0.9333333333333333
+      },
+      "Remaining records": {
+        "n": 26,
+        "both_include": 5,
+        "r1_only": 0,
+        "r2_only": 3,
+        "both_exclude": 18,
+        "observed_agreement": 0.8846153846153846,
+        "expected_agreement": 0.6183431952662722,
+        "kappa": 0.6976744186046511,
+        "standard_error": 0.16416913631432076,
+        "ci95": [
+          0.3759029114285824,
+          1.0194459257807198
+        ],
+        "pabak": 0.7692307692307692
+      }
+    },
+    "charting": {
+      "included_by_database": {
+        "Scopus": 9,
+        "Lens": 11
+      },
+      "validity_counts": {
+        "content": 20,
+        "construct": 1,
+        "reliability": 2,
+        "criterion": 0
+      },
+      "validity_index_distribution": {
+        "1": 18,
+        "2": 1,
+        "3": 1
+      },
+      "domain_coverage": {
+        "d1_governance": {
+          "n": 15,
+          "percent": 75.0,
+          "wilson_ci95": [
+            0.531299122381256,
+            0.8881382985923343
+          ]
+        },
+        "d2_business_case": {
+          "n": 15,
+          "percent": 75.0,
+          "wilson_ci95": [
+            0.531299122381256,
+            0.8881382985923343
+          ]
+        },
+        "d3_life_cycle": {
+          "n": 15,
+          "percent": 75.0,
+          "wilson_ci95": [
+            0.531299122381256,
+            0.8881382985923343
+          ]
+        },
+        "d4_integrated_planning": {
+          "n": 17,
+          "percent": 85.0,
+          "wilson_ci95": [
+            0.6395811352592431,
+            0.9476312541037835
+          ]
+        },
+        "d5_resources": {
+          "n": 6,
+          "percent": 30.0,
+          "wilson_ci95": [
+            0.1454772448676043,
+            0.5189728183535235
+          ]
+        },
+        "d6_stakeholders": {
+          "n": 8,
+          "percent": 40.0,
+          "wilson_ci95": [
+            0.21880653237281705,
+            0.6134184992377469
+          ]
+        },
+        "d7_risks": {
+          "n": 5,
+          "percent": 25.0,
+          "wilson_ci95": [
+            0.11186170140766569,
+            0.468700877618744
+          ]
+        },
+        "d8_control": {
+          "n": 19,
+          "percent": 95.0,
+          "wilson_ci95": [
+            0.763868806553258,
+            0.9911185511992047
+          ]
+        },
+        "d9_organizational_change": {
+          "n": 0,
+          "percent": 0.0,
+          "wilson_ci95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "d10_benefits": {
+          "n": 4,
+          "percent": 20.0,
+          "wilson_ci95": [
+            0.08065766257979806,
+            0.41601743225189364
+          ]
+        }
+      }
+    }
+  },
+  "flow": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"975\" height=\"643\" viewBox=\"0 0 975 643\" role=\"img\" aria-labelledby=\"flow-title\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#162d45\">\n<title id=\"flow-title\">PRISMA 2020 flow for the ISO project management alignment review</title>\n<style>.arrow{fill:none;stroke:#234669;stroke-width:1.5;marker-end:url(#arrow)}</style>\n<defs><marker id=\"arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0 0L8 4L0 8Z\" fill=\"#234669\"/></marker></defs>\n<rect width=\"975\" height=\"643\" fill=\"#fff\"/>\n<text x=\"25\" y=\"33\" font-size=\"21\" font-weight=\"bold\">PRISMA 2020 flow for the ISO alignment review</text>\n<rect x=\"25\" y=\"58\" width=\"390\" height=\"93\" rx=\"6\" fill=\"#f6f9fd\" stroke=\"#234669\"/>\n<text x=\"39\" y=\"85\" font-weight=\"bold\">Records identified from databases (n = 335)</text>\n<text x=\"39\" y=\"108\" font-weight=\"normal\">Scopus (n = 81)</text>\n<text x=\"39\" y=\"131\" font-weight=\"normal\">Lens (n = 254)</text>\n<rect x=\"460\" y=\"58\" width=\"490\" height=\"139\" rx=\"6\" fill=\"#f6f9fd\" stroke=\"#234669\"/>\n<text x=\"474\" y=\"85\" font-weight=\"bold\">Duplicates removed (n = 25)</text>\n<text x=\"474\" y=\"108\" font-weight=\"normal\">Marked ineligible by automation (n = 158)</text>\n<text x=\"474\" y=\"131\" font-weight=\"normal\">Document type = 80, language = 5, period = 73</text>\n<text x=\"474\" y=\"154\" font-weight=\"normal\">Removed for other reasons (n = 56)</text>\n<text x=\"474\" y=\"177\" font-weight=\"normal\">Lens records outside the period with missing type</text>\n<path d=\"M415 81H456\" class=\"arrow\"/>\n<rect x=\"25\" y=\"221\" width=\"390\" height=\"47\" rx=\"6\" fill=\"#f6f9fd\" stroke=\"#234669\"/>\n<text x=\"39\" y=\"248\" font-weight=\"bold\">Records screened (n = 96)</text>\n<rect x=\"460\" y=\"221\" width=\"490\" height=\"162\" rx=\"6\" fill=\"#f6f9fd\" stroke=\"#234669\"/>\n<text x=\"474\" y=\"248\" font-weight=\"bold\">Records excluded (n = 70)</text>\n<text x=\"474\" y=\"271\" font-weight=\"normal\">Standard mentioned only in passing (n = 41)</text>\n<text x=\"474\" y=\"294\" font-weight=\"normal\">Out of scope (n = 16)</text>\n<text x=\"474\" y=\"317\" font-weight=\"normal\">Ineligible document type (n = 9)</text>\n<text x=\"474\" y=\"340\" font-weight=\"normal\">Abstract or full text unavailable (n = 3)</text>\n<text x=\"474\" y=\"363\" font-weight=\"normal\">Reason not recorded (n = 1)</text>\n<path d=\"M415 244H456\" class=\"arrow\"/>\n<path d=\"M220 151V217\" class=\"arrow\"/>\n<rect x=\"25\" y=\"407\" width=\"390\" height=\"47\" rx=\"6\" fill=\"#f6f9fd\" stroke=\"#234669\"/>\n<text x=\"39\" y=\"434\" font-weight=\"bold\">Reports sought for retrieval (n = 26)</text>\n<rect x=\"460\" y=\"407\" width=\"490\" height=\"70\" rx=\"6\" fill=\"#f6f9fd\" stroke=\"#234669\"/>\n<text x=\"474\" y=\"434\" font-weight=\"bold\">Reports not retrieved (n = 0 recorded)</text>\n<text x=\"474\" y=\"457\" font-weight=\"normal\">Reports without a recorded full-text decision (n = 6)</text>\n<path d=\"M415 430H456\" class=\"arrow\"/>\n<path d=\"M220 268V403\" class=\"arrow\"/>\n<rect x=\"25\" y=\"501\" width=\"390\" height=\"47\" rx=\"6\" fill=\"#f6f9fd\" stroke=\"#234669\"/>\n<text x=\"39\" y=\"528\" font-weight=\"bold\">Reports assessed and coded (n = 20)</text>\n<rect x=\"460\" y=\"501\" width=\"490\" height=\"47\" rx=\"6\" fill=\"#f6f9fd\" stroke=\"#234669\"/>\n<text x=\"474\" y=\"528\" font-weight=\"bold\">Reports excluded after full-text assessment (n = 0)</text>\n<path d=\"M415 524H456\" class=\"arrow\"/>\n<path d=\"M220 454V497\" class=\"arrow\"/>\n<rect x=\"25\" y=\"572\" width=\"390\" height=\"47\" rx=\"6\" fill=\"#f6f9fd\" stroke=\"#234669\"/>\n<text x=\"39\" y=\"599\" font-weight=\"bold\">Documents included (n = 20)</text>\n<path d=\"M220 548V568\" class=\"arrow\"/>\n</svg>\n"
+};
+</script>
+<script>
+"use strict";
+
+const IsoPrisma = (() => {
+  const DATABASES = ["Scopus", "Lens"];
+  const STAGES = [
+    ["identified", "Identified in database exports"],
+    ["ineligible_document_type", "Ineligible document type"],
+    ["ineligible_language", "Ineligible language"],
+    ["outside_2020_2026", "Outside the publication period"],
+    ["missing_lens_type_outside_period", "Lens records with missing type outside the period"],
+    ["eligible_before_deduplication", "Eligible before deduplication"],
+    ["duplicates", "Duplicates removed"],
+    ["manual_screening", "Records for manual screening"]
+  ];
+
+  function parseCsv(text) {
+    const clean = text.replace(/^\uFEFF/, "");
+    const rows = [];
+    let row = [];
+    let value = "";
+    let quoted = false;
+    for (let i = 0; i < clean.length; i++) {
+      const c = clean[i];
+      if (quoted) {
+        if (c === '"' && clean[i + 1] === '"') {
+          value += '"';
+          i++;
+        } else if (c === '"') {
+          quoted = false;
+        } else {
+          value += c;
+        }
+      } else if (c === '"' && value === "") {
+        quoted = true;
+      } else if (c === ",") {
+        row.push(value);
+        value = "";
+      } else if (c === "\n" || c === "\r") {
+        row.push(value);
+        if (row.some(cell => cell.trim() !== "")) rows.push(row);
+        row = [];
+        value = "";
+        if (c === "\r" && clean[i + 1] === "\n") i++;
+      } else {
+        value += c;
+      }
+    }
+    if (quoted) throw new Error("Unterminated quoted field in CSV.");
+    row.push(value);
+    if (row.some(cell => cell.trim() !== "")) rows.push(row);
+    if (!rows.length) throw new Error("The CSV file is empty.");
+    const header = rows.shift().map(value => value.trim());
+    return { header, records: rows.map((values, i) => {
+      if (values.length !== header.length) throw new Error(`CSV row ${i + 2} does not match the header.`);
+      return Object.fromEntries(header.map((column, j) => [column, values[j]]));
+    }) };
+  }
+
+  function auditExports(scopusCsv, lensCsv) {
+    const sources = [scopusCsv, lensCsv];
+    const seenDoi = new Set();
+    const seenTitles = new Set();
+    const byDatabase = {};
+    DATABASES.forEach((database, index) => {
+      const scopus = database === "Scopus";
+      const yearField = scopus ? "Year" : "Publication Year";
+      const typeField = scopus ? "Document Type" : "Publication Type";
+      const lang = "Language of Original Document";
+      const allowed = scopus ? ["article", "review", "conference paper"] :
+        ["journal article", "conference proceedings article", ""];
+      const required = ["DOI", "Title", yearField, typeField, ...(scopus ? [lang] : [])];
+      const {header, records} = parseCsv(sources[index]);
+      if (!required.every(field => header.includes(field))) {
+        throw new Error(`Select a ${database} core export with fields ${required.join(", ")}.`);
+      }
+      const count = Object.fromEntries(STAGES.map(([key]) => [key, 0]));
+      byDatabase[database] = count;
+      for (const record of records) {
+        count.identified++;
+        const type = record[typeField].trim().toLowerCase();
+        const yearText = record[yearField].trim();
+        if (yearText && !/^\d{4}$/.test(yearText)) throw new Error(`Invalid publication year in ${database}.`);
+        const year = Number(yearText);
+        if (!allowed.includes(type)) {
+          count.ineligible_document_type++;
+          continue;
+        }
+        if (scopus && !["english", "spanish"].includes(record[lang].trim().toLowerCase())) {
+          count.ineligible_language++;
+          continue;
+        }
+        if (year < 2020 || year > 2026) {
+          const stage = !scopus && !type ? "missing_lens_type_outside_period" : "outside_2020_2026";
+          count[stage]++;
+          continue;
+        }
+        count.eligible_before_deduplication++;
+        const doi = record.DOI.trim().toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\/|^doi:\s*/, "");
+        const title = record.Title.toLowerCase().replace(/ß/g, "ss").normalize("NFKD").replace(/[^a-z0-9]/g, "");
+        const titleYear = `${title}:${year}`;
+        if ((doi && seenDoi.has(doi)) || (title && seenTitles.has(titleYear))) {
+          count.duplicates++;
+          continue;
+        }
+        if (doi) seenDoi.add(doi);
+        if (title) seenTitles.add(titleYear);
+        count.manual_screening++;
+      }
+    });
+    return byDatabase;
+  }
+
+  function screeningSummary(screening, coding) {
+    const included = screening.filter(row => row.consensus === "Include");
+    const unresolved = screening.filter(row => row.consensus === "Doubt").map(row => row.record_id);
+    const excluded = screening.filter(row => row.consensus === "Exclude");
+    const codes = new Set(coding.map(row => row.record_id));
+    if (included.length !== codes.size || included.some(row => !codes.has(row.record_id)) ||
+        new Set(screening.map(row => row.record_id)).size !== screening.length ||
+        included.length + unresolved.length + excluded.length !== screening.length) {
+      throw new Error("The screening decisions and coding records are inconsistent.");
+    }
+    const reasons = new Map();
+    const ratings = [0, 0, 0, 0];
+    for (const row of excluded) {
+      const reason = row.exclusion_reason || "Reason not recorded";
+      reasons.set(reason, (reasons.get(reason) || 0) + 1);
+    }
+    for (const row of screening) {
+      if (![row.reviewer_1, row.reviewer_2].every(rating => ["Include", "Doubt", "Exclude"].includes(rating))) {
+        throw new Error("The screening file includes an unsupported reviewer decision.");
+      }
+      const firstIncludes = row.reviewer_1 !== "Exclude";
+      const secondIncludes = row.reviewer_2 !== "Exclude";
+      ratings[(firstIncludes ? 0 : 2) + (secondIncludes ? 0 : 1)]++;
+    }
+    const [a, b, c, d] = ratings;
+    const n = screening.length;
+    const observed = (a + d) / n;
+    const chance = ((a + b) * (a + c) + (c + d) * (b + d)) / (n * n);
+    const kappa = (observed - chance) / (1 - chance);
+    const se = Math.sqrt(observed * (1 - observed) / (n * (1 - chance) ** 2));
+    return {
+      recordsScreened: n, excluded: excluded.length, included: included.length,
+      reportsSought: included.length + unresolved.length,
+      unresolved, reasons: [...reasons.entries()].sort((left, right) => right[1] - left[1]),
+      kappa, se, observed, ci: [kappa - 1.96 * se, kappa + 1.96 * se]
+    };
+  }
+
+  return {DATABASES, STAGES, parseCsv, auditExports, screeningSummary};
+})();
+</script>
+<script>
+"use strict";
+
+const select = id => document.getElementById(id);
+
+function element(tag, text) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function metric(list, name, value) {
+  const group = element("div");
+  group.append(element("dt", name), element("dd", String(value)));
+  list.append(group);
+}
+
+function makeTable(headers, rows) {
+  const table = element("table");
+  const header = table.createTHead().insertRow();
+  for (const title of headers) {
+    const th = element("th", title);
+    th.scope = "col";
+    header.append(th);
+  }
+  const body = table.createTBody();
+  for (const values of rows) {
+    const row = body.insertRow();
+    const first = element("th", values[0]);
+    first.scope = "row";
+    row.append(first);
+    for (const value of values.slice(1)) row.insertCell().textContent = value;
+  }
+  return table;
+}
+
+function stageRows(byDatabase) {
+  return IsoPrisma.STAGES.map(([key, name]) => {
+    const counts = IsoPrisma.DATABASES.map(source => byDatabase[source][key]);
+    return [name, ...counts, counts.reduce((a, b) => a + b, 0)];
+  });
+}
+
+function csv(rows) {
+  return rows.map(row => row.map(value => '"' + String(value).replaceAll('"', '""') + '"').join(",")).join("\n") + "\n";
+}
+
+function save(name, contents, mime) {
+  const url = URL.createObjectURL(new Blob([contents], {type: mime + ";charset=utf-8"}));
+  const anchor = element("a");
+  anchor.href = url;
+  anchor.download = name;
+  document.body.append(anchor);
+  anchor.click();
+  anchor.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 5000);
+}
+
+function importedType(record) {
+  if (record.header.includes("Document Type") && record.header.includes("Year")) return "Scopus";
+  if (record.header.includes("Publication Type") && record.header.includes("Publication Year")) return "Lens";
+  throw new Error("Choose an original Scopus or Lens CSV export with the database-specific header.");
+}
+
+function initImport(source) {
+  const files = {Scopus: null, Lens: null};
+  const form = select("verify");
+  const button = form.querySelector('button[type="submit"]');
+  const status = select("verification");
+  const panel = select("audit-panel");
+  const differences = select("differences");
+  const headers = ["Stage", ...IsoPrisma.DATABASES, "Total"];
+  let imported = null;
+  let update = 0;
+
+  function clearAudit() {
+    imported = null;
+    panel.hidden = true;
+    differences.hidden = true;
+  }
+
+  function list() {
+    select("selected-files").textContent = IsoPrisma.DATABASES.map(
+      database => database + ": " + (files[database]?.name ?? "No file selected")
+    ).join(" · ");
+  }
+
+  for (const database of IsoPrisma.DATABASES) {
+    const input = select(database.toLowerCase());
+    input.addEventListener("change", () => {
+      update++;
+      clearAudit();
+      files[database] = input.files[0] || null;
+      status.textContent = "";
+      list();
+    });
+  }
+  async function receive(supplied) {
+    if (!supplied.length) return;
+    const current = ++update;
+    const incoming = {};
+    try {
+      for (const file of supplied) {
+        const type = importedType(IsoPrisma.parseCsv(await file.text()));
+        if (incoming[type]) throw new Error("Choose only one CSV file per database.");
+        incoming[type] = file;
+      }
+      if (current !== update) return;
+      for (const database of Object.keys(incoming)) {
+        files[database] = incoming[database];
+        select(database.toLowerCase()).value = "";
+      }
+      clearAudit();
+      status.textContent = "";
+      list();
+    } catch (error) {
+      if (current === update) status.textContent = error.message;
+    }
+  }
+
+  const drop = select("drop");
+  const picker = select("picker");
+  drop.addEventListener("click", () => picker.click());
+  picker.addEventListener("change", () => {
+    receive(Array.from(picker.files));
+    picker.value = "";
+  });
+  drop.addEventListener("dragover", event => { event.preventDefault(); drop.classList.add("on"); });
+  drop.addEventListener("dragleave", () => drop.classList.remove("on"));
+  drop.addEventListener("drop", event => {
+    event.preventDefault();
+    drop.classList.remove("on");
+    receive(Array.from(event.dataTransfer.files));
+  });
+  select("clear").addEventListener("click", () => {
+    update++;
+    form.reset();
+    for (const database of IsoPrisma.DATABASES) files[database] = null;
+    clearAudit();
+    status.textContent = "";
+    list();
+  });
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    const current = update;
+    const input = {...files};
+    button.disabled = true;
+    clearAudit();
+    try {
+      if (!input.Scopus || !input.Lens) throw new Error("Select both original core CSV exports.");
+      const [scopus, lens] = await Promise.all(IsoPrisma.DATABASES.map(database => input[database].text()));
+      if (current !== update) return;
+      const calculated = IsoPrisma.auditExports(scopus, lens);
+      const mismatch = [];
+      for (const database of IsoPrisma.DATABASES) {
+        for (const [key, stage] of IsoPrisma.STAGES) {
+          const expected = source[database][key];
+          const actual = calculated[database][key];
+          if (expected !== actual) mismatch.push(`${database} · ${stage} · archived ${expected}, imported ${actual}`);
+        }
+      }
+      imported = stageRows(calculated);
+      select("imported-counts").replaceChildren(makeTable(headers, imported));
+      panel.hidden = false;
+      status.textContent = mismatch.length ?
+        "The imported counts differ from the archived review. Manual decisions below are from the original review." :
+        "Both exports reproduce all eight pre-screening stage counts for Scopus and Lens.";
+      differences.textContent = mismatch.join("\n");
+      differences.hidden = !mismatch.length;
+    } catch (error) {
+      status.textContent = error.message;
+    } finally {
+      button.disabled = false;
+    }
+  });
+  select("download-import").addEventListener("click", () => {
+    if (imported) save("iso_imported_pre_screening_counts.csv", csv([headers, ...imported]), "text/csv");
+  });
+  list();
+}
+
+function initStudy() {
+  const {audit, screening, coding, queries, flow} = ISO_REVIEW_DATA;
+  const source = audit.identification;
+  const declared = audit.screening;
+  const archivedAgreement = audit.agreement.all_records;
+  const stats = IsoPrisma.screeningSummary(IsoPrisma.parseCsv(screening).records, IsoPrisma.parseCsv(coding).records);
+  if (source.total.manual_screening !== stats.recordsScreened ||
+      declared.reports_sought !== stats.reportsSought ||
+      declared.excluded !== stats.excluded || declared.included !== stats.included ||
+      declared.reports_without_full_text_decision.join() !== stats.unresolved.join() ||
+      Math.abs(archivedAgreement.kappa - stats.kappa) > 1e-10) {
+    throw new Error("The archived counts, screening decisions and coding files are inconsistent.");
+  }
+  for (const [key, value] of [
+    ["Identified", source.total.identified], ["Duplicates", source.total.duplicates],
+    ["Screened by reviewers", stats.recordsScreened], ["Reports sought", stats.reportsSought],
+    ["Without full-text decision", stats.unresolved.length], ["Included", stats.included]
+  ]) metric(select("headline"), key, value);
+  for (const [key, value] of [
+    ["Cohen’s κ", stats.kappa.toFixed(3)], ["Standard error", stats.se.toFixed(3)],
+    ["95% confidence interval", stats.ci.map(point => point.toFixed(3)).join("–")],
+    ["Observed agreement", `${(100 * stats.observed).toFixed(1)}%`]
+  ]) metric(select("agreement"), key, value);
+  select("agreement-table").append(makeTable(["Reviewer 1", "Reviewer 2 include", "Reviewer 2 exclude"], [
+    ["Include", archivedAgreement.both_include, archivedAgreement.r1_only],
+    ["Exclude", archivedAgreement.r2_only, archivedAgreement.both_exclude]
+  ]));
+  select("counts").append(makeTable(["Stage", ...IsoPrisma.DATABASES, "Total"], stageRows(source.by_database)));
+
+  const decisions = select("decisions");
+  decisions.append(element("h3", `Reasons for ${stats.excluded} title and abstract exclusions`));
+  const reasons = element("ul");
+  for (const [reason, count] of stats.reasons) reasons.append(element("li", `${reason} (n = ${count})`));
+  decisions.append(reasons);
+  decisions.append(element("h3", "Full-text report accounting"));
+  decisions.append(element("p", `${declared.reports_not_retrieved_recorded} reports recorded as not retrieved. ${stats.included} reports assessed and coded. ${declared.reports_excluded_after_full_text_recorded} full-text exclusions recorded.`));
+  decisions.append(element("p", `Reports without a recorded full-text decision: ${stats.unresolved.join(", ")}.`));
+
+  const queryRows = IsoPrisma.parseCsv(queries).records;
+  for (const row of queryRows) {
+    select("queries").append(element("h3", `${row.database} (${row.interface})`), element("pre", row.search_query));
+  }
+  const report = [
+    ["Study scope", "Project management alignment with ISO 21500, ISO 21502 and ISO 10006 in organisations, 2020–2026."],
+    ["Search and pre-screening", `The core searches identified ${source.total.identified} records (Scopus ${source.by_database.Scopus.identified}, Lens ${source.by_database.Lens.identified}). Document type, Scopus language and publication period filters preceded duplicate removal. ${source.total.duplicates} duplicates were removed by DOI or normalised title and year.`],
+    ["Screening and full text", `${stats.recordsScreened} unique records were independently screened by two reviewers. They excluded ${stats.excluded} at title and abstract, sought ${stats.reportsSought} reports and assessed and coded ${stats.included}. ${stats.unresolved.length} reports had no recorded full-text decision. ${declared.reports_not_retrieved_recorded} were recorded as not retrieved, and ${declared.reports_excluded_after_full_text_recorded} full-text exclusions were recorded.`],
+    ["Agreement", `Cohen’s κ was ${stats.kappa.toFixed(3)} with Doubt coded as Include (95% CI ${stats.ci.map(n => n.toFixed(3)).join("–")}).`],
+    ["Coding and analysis", "The review charts ten project-management domains and scores reported validity evidence for content, construct, reliability and criterion validity (IEV, 0–4). Citation and domain coverage analyses follow the manuscript."],
+    ["Registration and disclosures", "Exact database search dates, OSF registration details and author declarations require confirmation. See the execution-aligned protocol and Supplements S1–S4."]
+  ];
+  const summary = select("pro");
+  for (const [heading, content] of report) summary.append(element("h3", heading), element("p", content));
+  const title = "PRISMA Study Summary | ISO 21500 and ISO 10006";
+  select("fw").innerHTML = flow;
+  select("download-flow").onclick = () => save("iso_prisma_2020_flow.svg", flow, "image/svg+xml");
+  select("download-log").onclick = () => save("iso_screening_decisions.csv", screening, "text/csv");
+  select("download-audit").onclick = () => save("iso_review_audit.json", JSON.stringify(audit, null, 2), "application/json");
+  select("download-coding").onclick = () => save("iso_included_document_coding.csv", coding, "text/csv");
+  select("download-report").onclick = () => {
+    const queryContent = select("queries").innerHTML;
+    save("iso_prisma_study_summary.html", `<!doctype html><html lang="en"><meta charset="utf-8"><title>${title}</title><style>body{font:16px/1.5 system-ui;max-width:1000px;margin:2rem auto;padding:0 1rem}pre{white-space:pre-wrap}svg{max-width:100%;height:auto}</style><h1>${title}</h1>${summary.innerHTML}<h2>Exact query strings</h2>${queryContent}<h2>PRISMA flow</h2>${flow}</html>`, "text/html");
+  };
+  select("download-text").onclick = () => save("iso_prisma_study_summary.md",
+    "# " + title + "\n\n" + report.map(([h, p]) => `## ${h}\n\n${p}`).join("\n\n") +
+    "\n\n## Exact query strings\n\n" + queryRows.map(row => `### ${row.database}\n\n${row.search_query}`).join("\n\n") + "\n",
+    "text/markdown");
+  initImport(source.by_database);
+}
+
+try {
+  initStudy();
+} catch (error) {
+  select("error").hidden = false;
+  select("error").textContent = error.message;
+}
+</script>
+</body></html>

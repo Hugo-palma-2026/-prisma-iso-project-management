@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PRISMA Automatic | ISO 21500 and ISO 10006</title>
+<link rel="stylesheet" href="assets/styles.css">
+<script defer src="assets/study-data.js"></script>
+<script defer src="assets/prisma.js"></script>
+<script defer src="assets/interface.js"></script>
+</head><body><main>
+<h1>PRISMA Automatic</h1>
+<p class="sub">A Scientometric Mapping of How the Alignment of Project Management with ISO 21500 and ISO 10006 Is Assessed (2020–2026)</p>
+<p id="error" role="alert" hidden></p>
+
+<section class="card"><h2><span class="n">1</span> Research questions and eligibility</h2>
+<details><summary>Research questions</summary>
+<ol>
+<li>How has research on the application and assessment of the standards grown and been structured?</li>
+<li>What instruments, domains, scales and evidence requirements are used to assess alignment?</li>
+<li>What validity evidence is reported, and how is it associated with citations?</li>
+<li>Which of the ten project management domains, sectors and regions remain uncovered?</li>
+</ol></details>
+<details><summary>Eligibility and database search strategies</summary>
+<p>Eligible studies address the application, assessment or measurement of alignment, compliance or implementation of ISO 21500, ISO 21502 or ISO 10006 in organisations. The retrieval period was 2020–2026. The review considered journal articles, reviews and conference papers in English or Spanish. Reviewers assessed relevance and whether the standard was mentioned only in passing.</p>
+<p>Core Scopus and Lens records are processed using the database-specific type rules, the Scopus language filter and publication years before duplicate removal. An eligible Scopus record is retained for a cross-source duplicate. Two reviewers independently assess title and abstract. Exact search dates and OSF registration details require author confirmation.</p>
+<div id="queries"></div>
+</details></section>
+
+<section class="card"><h2><span class="n">2</span> Import database exports</h2>
+<p class="sub">Select the original core Scopus and Lens CSV exports to reproduce the counts before manual screening. Files are processed locally in your browser.</p>
+<button type="button" class="drop" id="drop">Choose or drop the two core CSV files here</button>
+<input type="file" id="picker" accept=".csv,text/csv" multiple hidden>
+<form id="verify">
+<div class="g">
+<label for="scopus">Scopus core CSV<input type="file" id="scopus" accept=".csv,text/csv"></label>
+<label for="lens">Lens core CSV<input type="file" id="lens" accept=".csv,text/csv"></label>
+</div>
+<p id="selected-files" class="sub" aria-live="polite"></p>
+<div class="row"><button type="submit">Process and compare with the archive</button><button type="button" class="s" id="clear">Clear files</button></div>
+</form>
+<p id="verification" role="status"></p>
+<pre id="differences" hidden></pre>
+<div id="audit-panel" hidden>
+<h3>Imported pre-screening results</h3>
+<div class="scroll" id="imported-counts"></div>
+<button type="button" class="s" id="download-import">Download imported counts (.csv)</button>
+</div>
+</section>
+
+<section class="card"><h2><span class="n">3</span> Archived review results</h2>
+<p class="sub">Manual decisions and coding are taken from the completed review files.</p>
+<dl id="headline" class="k"></dl>
+<details><summary>Source counts and screening decisions</summary>
+<div id="counts" class="scroll"></div><div id="decisions"></div>
+</details></section>
+
+<section class="card"><h2><span class="n">4</span> PRISMA 2020 flow diagram</h2>
+<div class="sc" id="fw"></div>
+<div class="row">
+<button class="s" type="button" id="download-flow">Download diagram (.svg)</button>
+<button class="s" type="button" id="download-log">Download screening decisions (.csv)</button>
+<button class="s" type="button" id="download-audit">Download review audit (.json)</button>
+</div></section>
+
+<section class="card"><h2><span class="n">κ</span> Reviewer agreement</h2>
+<dl id="agreement" class="k"></dl>
+<p>Binary agreement counts Doubt as Include. Calibration κ was 0.600 against a threshold of 0.70. The screening record contains no repeated calibration.</p>
+<details><summary>Reviewer agreement table</summary><div id="agreement-table" class="scroll"></div></details></section>
+
+<section class="card"><h2><span class="n">5</span> Study methods and protocol summary</h2>
+<div id="pro"></div>
+<div class="row">
+<button type="button" id="download-report">Download summary (.html)</button>
+<button type="button" class="s" id="download-text">Download summary (.md)</button>
+<button type="button" class="s" id="download-coding">Download included-document coding (.csv)</button>
+</div>
+<ul id="resources">
+<li><a href="iso-study/protocol/Supplements_S1-S3_Public.docx">Public Supplements S1–S3 (Word)</a></li>
+<li><a href="iso-study/data/ISO_Review_Public_Workbook.xlsx">Public review workbook (Excel)</a></li>
+</ul></section>
+
+<section class="card"><h2><span class="n">6</span> PRISMA 2020 reporting checklist</h2>
+<p>The reporting checklist is supplied as Supplement S4. Registration, exact search dates and author disclosures are reported according to the supplied manuscript and accompanying files.</p>
+<p id="checklist-resource"><a href="iso-study/protocol/S4_PRISMA_2020_Reporting_Checklist.docx">Open Supplement S4 (Word)</a></p>
+</section>
+</main></body></html>
